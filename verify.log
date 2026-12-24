@@ -1,0 +1,6 @@
+sha256 b50f19918d064e7e5f174a46e022acb3e13608b78bf1a63502ee33c61a0030dc
+terms=4000 a(n)=686199319 c=6a/n^3=0.064331
+Sidon difference check PASS
+independent greedy to n=300 PASS
+negative control PASS
+PASS
