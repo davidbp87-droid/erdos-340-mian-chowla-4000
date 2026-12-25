@@ -1,4 +1,4 @@
-# Erdős problem #340 — Mian–Chowla greedy Sidon sequence to n = 4000
+# Erdős problem #340 — Mian–Chowla greedy Sidon sequence to n = 4000 (correction: terms not new)
 
 David Balsa <davidbp87@gmail.com> · 24 December 2026
 
@@ -10,10 +10,13 @@ Let A = {1, 2, 4, 8, 13, 21, 31, 45, 66, 81, 97, …} be the greedy Sidon
 Known: a_n ≪ n^3 (trivially a_n ≤ n^3/6 + O(n^2)); December 2026 work
 improved the cubic constant (6a_{n+1} ≤ 0.9799 n^3, partial, verified
 22 Dec 2026) and its certificate regenerates the first 2,000 terms with
-a_2000 = 96,592,680. OEIS A005282 lists 50 terms, no b-file (checked
-24 Dec 2026); SciNet recorded a(1500) = 43,205,712.
+a_2000 = 96,592,680. **Correction (25 Dec 2026, reviewer):** OEIS
+A005282 has a b-file with 10,000 terms (longer than this package), so
+the terms to n = 4000 below are **not new**; the earlier statement
+that A005282 lists 50 terms with no b-file was wrong. SciNet recorded
+a(1500) = 43,205,712.
 
-## New finite result
+## Finite result (independent recomputation; terms not new)
 
 Exact greedy terms to **n = 4000**:
 
@@ -26,9 +29,10 @@ Exact greedy terms to **n = 4000**:
 | 3500 | 470,390,552 | 0.065827 |
 | 4000 | **686,199,319** | **0.064331** |
 
-a(1500) and a(2000) reproduce the previously recorded values exactly;
-terms beyond n = 2000 are new on the basis of dated searches
-(erdosproblems.com, OEIS incl. b-file, Zenodo/DataCite, 24 Dec 2026).
+a(1500) and a(2000) reproduce the previously recorded values exactly.
+**Correction:** terms beyond n = 2000 are not new either — the OEIS
+A005282 b-file already runs to 10,000 terms. This package is an
+independent recomputation to n = 4000 only.
 The full list is in terms.txt
 (sha256 b50f19918d064e7e5f174a46e022acb3e13608b78bf1a63502ee33c61a0030dc).
 The ratio 6a_n/n^3 keeps decreasing, consistent with a_n = o(n^3), but
