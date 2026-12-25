@@ -15,7 +15,7 @@ reproducing a(1500) and a(2000) exactly; two runs (to 3000 and 4000)
 agree on common terms. This is finite data only; the growth question
 remains open.
 
-Intended repository: https://github.com/davidbp87-droid/erdos-340-mian-chowla-4000 — creation was rate-limited by GitHub on 24 Dec 2026 ("created too many repositories, too quickly"), so at submission time this package is local (publish-340/) pending upload. Contains greedy_sidon.c, the full
+Repository: https://github.com/davidbp87-droid/erdos-340-mian-chowla-4000. Contains greedy_sidon.c, the full
 term list with sha256, logs, results.json and an independent
 Python-stdlib verifier (verify.py) with negative controls; clean-copy PASS.
 
